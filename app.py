@@ -1,4 +1,3 @@
-"""팀원 2 담당: Streamlit 사용자 화면 및 기능 통합."""
 import io
 import pandas as pd
 import streamlit as st
