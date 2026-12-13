@@ -1,4 +1,4 @@
-# 💬 AI Review Sentiment Analyzer
+# AI Review Sentiment Analyzer
 
 ## 1. Project Overview
 
@@ -20,20 +20,18 @@ Users can enter a single review or upload a CSV file containing multiple reviews
 
 ## 3. Demo
 
-### Single Review Analysis
+The application screenshots are included in the `docs` folder of this repository.
 
-The screenshot below shows the application analyzing an English product review and displaying its predicted sentiment and score.
-
-![Single Review Analysis](docs/demo.png)
-
-### Multiple Review Analysis
-
-Upload a CSV file containing a column named `review` to analyze multiple reviews. The application displays a statistical summary, a sentiment distribution chart, detailed results, and a CSV download option.
+- Application Interface
+- Positive Review Analysis
+- Negative Review Analysis
+- CSV File Upload
+- Multiple Review Analysis
 
 ## 4. Technologies & Dependencies
 
 | Technology / Package | Version |
-|---|---|
+| -------------------- | ------- |
 | Python | 3.12 (tested locally) |
 | Transformers | `>=4.40,<5` |
 | PyTorch | `>=2.2` |
@@ -41,7 +39,11 @@ Upload a CSV file containing a column named `review` to analyze multiple reviews
 | Pandas | Installed via `requirements.txt` |
 | Matplotlib | Installed via `requirements.txt` |
 
-Install all required packages with `pip install -r requirements.txt`.
+Install all required packages with:
+
+```bash
+pip install -r requirements.txt
+```
 
 ## 5. AI Model
 
@@ -84,13 +86,15 @@ Open the local URL shown in the terminal in your web browser.
 
 ### 5) Analyze Reviews
 
-**Single review**
+**Single Review**
+
 1. Open the **리뷰 하나 분석하기** tab.
 2. Enter an English product review.
 3. Click **감정 분석**.
 4. Check the predicted sentiment and score.
 
-**Multiple reviews**
+**Multiple Reviews**
+
 1. Open the **여러 리뷰 분석하기** tab.
 2. Upload a CSV file containing a column named `review` (one review per row).
 3. Click **전체 리뷰 분석**.
@@ -110,13 +114,17 @@ AI-Review-Sentiment-Analyzer/
 ├── tests/
 │   └── test_sentiment.py
 └── docs/
-    └── demo.png
+    ├── demo1.png
+    ├── demo2.png
+    ├── demo3.png
+    ├── demo4.png
+    └── demo5.png
 ```
 
 ## 8. Team Contributions
 
 | Team Member | Contribution | Main File |
-|---|---|---|
+| ----------- | ------------ | --------- |
 | Member 1 | AI sentiment analysis using Hugging Face | `sentiment.py` |
 | Member 2 | Streamlit web application and user interface | `app.py` |
 | Member 3 | Review statistics and data visualization | `analysis.py`, `visualization.py` |
@@ -129,10 +137,3 @@ AI-Review-Sentiment-Analyzer/
 - [Pandas Documentation](https://pandas.pydata.org/docs/)
 - [Matplotlib Documentation](https://matplotlib.org/stable/)
 - [PyTorch Documentation](https://pytorch.org/docs/stable/)
-
-- ## demo images
-
-- <img width="2046" height="1328" alt="image" src="https://github.com/user-attachments/assets/03403288-71c2-4f4a-a394-16499f3e0cf1" />
-<img width="2082" height="1180" alt="image" src="https://github.com/user-attachments/assets/75164cb2-7e40-40c9-9dad-b57ebd3b510e" />
-<img width="2054" height="1296" alt="image" src="https://github.com/user-attachments/assets/21fad6ac-1c4c-40eb-aae6-2ba7144f9eb9" />
-
