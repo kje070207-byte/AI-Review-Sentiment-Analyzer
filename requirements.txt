@@ -1,2 +1,5 @@
 transformers>=4.40,<5
 torch>=2.2
+streamlit
+pandas
+matplotlib
