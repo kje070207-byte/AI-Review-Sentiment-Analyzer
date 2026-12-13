@@ -20,13 +20,20 @@ Users can enter a single review or upload a CSV file containing multiple reviews
 
 ## 3. Demo
 
-The application screenshots are included in the `docs` folder of this repository.
+### 1. Application Interface
+![Application Interface](docs/demo1.png)
 
-- Application Interface
-- Positive Review Analysis
-- Negative Review Analysis
-- CSV File Upload
-- Multiple Review Analysis
+### 2. Positive Review Analysis
+![Positive Review Analysis](docs/demo2.png)
+
+### 3. Negative Review Analysis
+![Negative Review Analysis](docs/demo3.png)
+
+### 4. CSV File Upload
+![CSV File Upload](docs/demo4.png)
+
+### 5. Multiple Review Analysis
+![Multiple Review Analysis](docs/demo5.png)
 
 ## 4. Technologies & Dependencies
 
