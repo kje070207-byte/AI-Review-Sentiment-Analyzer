@@ -1,98 +1,140 @@
-# AI-Review-Sentiment-Analyzer
-AI-based review sentiment analysis open source project
-# AI Review Sentiment Analyzer
+# 💬 AI Review Sentiment Analyzer
 
 ## 1. Project Overview
 
-AI Review Sentiment Analyzer is a project that uses artificial intelligence to analyze customer reviews and classify their sentiment as positive or negative.
+AI Review Sentiment Analyzer is a web application that uses a pre-trained AI model from Hugging Face to analyze the sentiment of English product reviews.
 
-The project aims to help users understand customer feedback more efficiently through automated sentiment analysis and data visualization.
+Users can enter a single review or upload a CSV file containing multiple reviews. The application classifies each review as positive or negative and displays the analysis results with confidence scores.
 
-### Main Features
-- Sentiment analysis of individual reviews
-- Batch sentiment analysis using CSV files
-- Positive and negative sentiment classification
-- Sentiment score display
-- Statistical analysis and data visualization
+For multiple reviews, it also provides statistical summaries, visualizations, and an option to download the analysis results as a CSV file.
 
-**Note:** The current pretrained model is designed for English reviews. Korean review analysis may not be accurate.
+## 2. Main Features
 
-## 2. Demo
+- **Single Review Analysis**: Enter an English product review and analyze its sentiment.
+- **Multiple Review Analysis**: Upload a CSV file to analyze multiple reviews at once.
+- **Sentiment Classification**: Classify reviews as POSITIVE or NEGATIVE.
+- **Confidence Score**: Display the model's confidence score for each prediction.
+- **Statistical Analysis**: Calculate the number and percentage of positive and negative reviews.
+- **Data Visualization**: Display the sentiment distribution using a pie chart.
+- **CSV Download**: Download the analysis results as a CSV file.
 
-### Application Interface
-![Application Screenshot](docs/demo.png)
+**Note:** The current AI model is designed for English reviews. Korean reviews may not be analyzed accurately.
 
-### Example
-- Input: "The product is great and delivery was fast."
-- Expected sentiment: POSITIVE
+## 3. Demo
 
-- Input: "The product was terrible and the quality was poor."
-- Expected sentiment: NEGATIVE
+### Single Review Analysis
 
-*Replace the screenshot path with an actual application screenshot.*
+The application analyzes an English product review and displays its predicted sentiment and confidence score.
 
-## 3. Packages and Requirements
+![Single Review Analysis](docs/demo.png)
 
-| Package | Version / Requirement | Purpose |
-|---|---|---|
-| Python | Check installed version | Programming language |
-| Transformers | >=4.40, <5 | AI sentiment analysis |
-| PyTorch | >=2.2 | Deep learning framework |
-| Streamlit | Check installed version | Web application |
-| Pandas | Check installed version | Data processing |
-| Matplotlib | Check installed version | Data visualization |
+### Multiple Review Analysis
 
-Install the required packages:
+Users can upload a CSV file containing a column named `review` to analyze multiple reviews. The application displays statistical summaries, a sentiment distribution chart, and detailed results.
 
-```bash
-pip install -r requirements.txt
-```
+## 4. Technologies & Dependencies
 
-## 4. How to Run
+| Technology / Package | Version |
+|---|---|
+| Python | 3.12 |
+| Transformers | >= 4.40, < 5 |
+| PyTorch | >= 2.2 |
+| Streamlit | requirements.txt |
+| Pandas | requirements.txt |
+| Matplotlib | requirements.txt |
 
-### Step 1. Clone the repository
+The required packages can be installed using `requirements.txt`.
+
+## 5. AI Model
+
+This project uses a pre-trained DistilBERT model fine-tuned for sentiment analysis.
+
+- **Model:** distilbert/distilbert-base-uncased-finetuned-sst-2-english
+- **Platform:** Hugging Face
+- **Library:** Transformers
+- **Task:** Sentiment Analysis
+- **Output Labels:** POSITIVE / NEGATIVE
+
+[View the model on Hugging Face](https://huggingface.co/distilbert/distilbert-base-uncased-finetuned-sst-2-english)
+
+## 6. Installation & Usage
+
+### 1) Clone the Repository
 
 ```bash
 git clone https://github.com/kje070207-byte/AI-Review-Sentiment-Analyzer.git
 cd AI-Review-Sentiment-Analyzer
 ```
 
-### Step 2. Install dependencies
+### 2) Create a Virtual Environment
 
 ```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+### 3) Install Dependencies
+
+```bash
+python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-### Step 3. Run the application
+### 4) Run the Application
 
 ```bash
 streamlit run app.py
 ```
 
-The application will open in your web browser.
+After running the command, open the local URL displayed in the terminal to access the application.
 
-Note: All Python modules imported by app.py must be present in the repository. An internet connection is required for the initial download of the pretrained model.
+### 5) How to Use
 
-## 5. AI Model
+**Single Review Analysis**
+1. Open the "리뷰 하나 분석하기" tab.
+2. Enter an English product review.
+3. Click the "감정 분석" button.
+4. Check the predicted sentiment and confidence score.
 
-- Model: distilbert/distilbert-base-uncased-finetuned-sst-2-english
-- Provider: Hugging Face
-- Task: English sentiment classification
-- Output: POSITIVE or NEGATIVE
+**Multiple Review Analysis**
+1. Open the "여러 리뷰 분석하기" tab.
+2. Upload a CSV file containing a column named `review`.
+3. Click the "전체 리뷰 분석" button.
+4. Check the analysis summary, chart, and detailed results.
+5. Download the results as a CSV file if needed.
 
-## 6. References
+## 7. Project Structure
 
-- Hugging Face Transformers Documentation: https://huggingface.co/docs/transformers
-- Pretrained Model: https://huggingface.co/distilbert/distilbert-base-uncased-finetuned-sst-2-english
-- Streamlit Documentation: https://docs.streamlit.io/
-- Pandas Documentation: https://pandas.pydata.org/docs/
-- Matplotlib Documentation: https://matplotlib.org/stable/
+```text
+AI-Review-Sentiment-Analyzer/
+│
+├── app.py
+├── sentiment.py
+├── analysis.py
+├── visualization.py
+├── requirements.txt
+├── README.md
+│
+├── tests/
+│   └── test_sentiment.py
+│
+└── docs/
+    └── demo.png
+```
 
-## 7. Team Contributions
+## 8. Team Contributions
 
-- Member 1: AI Sentiment Analysis Module
-- Member 2: Streamlit Application Interface (app.py)
-- Member 3: Review Statistics and Data Visualization (analysis.py, visualization.py)
-- 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/4b13b367-f3ba-44a6-a709-2399d162321c" />
+| Team Member | Contribution | Main File |
+|---|---|---|
+| Member 1 | AI sentiment analysis using Hugging Face | sentiment.py |
+| Member 2 | Streamlit web application and user interface | app.py |
+| Member 3 | Review statistics and data visualization | analysis.py, visualization.py |
 
+## 9. References
+
+- [Hugging Face Transformers Documentation](https://huggingface.co/docs/transformers/index)
+- [DistilBERT SST-2 Model](https://huggingface.co/distilbert/distilbert-base-uncased-finetuned-sst-2-english)
+- [Streamlit Documentation](https://docs.streamlit.io/)
+- [Pandas Documentation](https://pandas.pydata.org/docs/)
+- [Matplotlib Documentation](https://matplotlib.org/stable/)
+- [PyTorch Documentation](https://pytorch.org/docs/stable/)
