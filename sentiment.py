@@ -1,10 +1,4 @@
-"""
-Team Member 1: AI Sentiment Analysis Module
-Project: AI Review Sentiment Analyzer
 
-Uses a pretrained Hugging Face text-classification model.
-Default model is English-only; do not interpret Korean reviews with this model.
-"""
 from functools import lru_cache
 from typing import Any
 
