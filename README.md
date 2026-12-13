@@ -91,8 +91,8 @@ Note: All Python modules imported by app.py must be present in the repository. A
 ## 7. Team Contributions
 
 - Member 1: AI Sentiment Analysis Module
-- Member 2: Review Statistics and Data Visualization
-- Member 3: Streamlit Application Interface
-
+- Member 2: Streamlit Application Interface (app.py)
+- Member 3: Review Statistics and Data Visualization (analysis.py, visualization.py)
+- 
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/4b13b367-f3ba-44a6-a709-2399d162321c" />
 
