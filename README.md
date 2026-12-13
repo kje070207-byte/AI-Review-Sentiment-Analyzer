@@ -129,3 +129,10 @@ AI-Review-Sentiment-Analyzer/
 - [Pandas Documentation](https://pandas.pydata.org/docs/)
 - [Matplotlib Documentation](https://matplotlib.org/stable/)
 - [PyTorch Documentation](https://pytorch.org/docs/stable/)
+
+- ## demo images
+
+- <img width="2046" height="1328" alt="image" src="https://github.com/user-attachments/assets/03403288-71c2-4f4a-a394-16499f3e0cf1" />
+<img width="2082" height="1180" alt="image" src="https://github.com/user-attachments/assets/75164cb2-7e40-40c9-9dad-b57ebd3b510e" />
+<img width="2054" height="1296" alt="image" src="https://github.com/user-attachments/assets/21fad6ac-1c4c-40eb-aae6-2ba7144f9eb9" />
+
